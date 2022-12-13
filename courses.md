@@ -1,0 +1,5 @@
+| HTTP Verb | Endpoint               | Notes               | Login required? | Permission required? | End user view? | Creator view? | Has form? | Redirects to? |
+|-----------|------------------------|---------------------|-----------------|----------------------|----------------|---------------|-----------|---------------|
+| get       | courses/               | list all courses    | n               | n                    | y              | n             | n         | na            |
+| get       | courses/tag/<tag_id>/  | list courses by tag | n               | n                    | y              | n             | n         | na            |
+| get       | courses/<course-slug>/ | course detail view  | n               | n                    | y              | n             | n         | na            |
